@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Global Empire Dream Team · Brian Cromley — The Golden Rockstar</title>
+<meta name="description" content="Official personal website of Brian Cromley (The Golden Rockstar), Founder of The Global Empire Dream Team: leadership, vision, 10X Crown Ambassador, XAB Club 10X Diamond &amp; 2X Blue Diamond Executive." />
+<meta property="og:title" content="Global Empire Dream Team · Brian Cromley" />
+<meta property="og:description" content="Leadership. Vision. Global Success. Explore Brian Cromley's leadership journey and Global Empire Dream Team community." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#03090c" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" as="image" href="assets/images/brian-portrait-cutout.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;0,6..96,800;1,6..96,500&family=Great+Vibes&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="assets/css/app.css" />
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-inner">
+    <div class="ring"></div>
+    <p>GLOBAL EMPIRE · BRIAN CROMLEY</p>
+  </div>
+</div>
+
+<div class="ambient" aria-hidden="true">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+</div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+<div id="mapLabels" aria-hidden="true"></div>
+<div class="scroll-progress" id="progress"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header>
+  <nav class="nav" id="nav" aria-label="Primary navigation">
+    <a href="#/" class="brand" aria-label="Global Empire Dream Team — Brian Cromley home">
+      <span class="brand-emblem">
+        <img class="brand-logo" src="assets/images/global-empire-logo.png" alt="Global Empire Dream Team logo" />
+      </span>
+      <span class="brand-words">
+        <strong>BRIAN CROMLEY</strong>
+        <small>Global Empire · The Golden Rockstar</small>
+      </span>
+      <span class="brand-x" aria-hidden="true">×</span>
+      <img class="brand-xab" src="assets/images/xab-logo.png" alt="XAB Club official logo" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#/" data-page="home">Home</a></li>
+      <li><a href="#/about" data-page="about">About Me</a></li>
+      <li><a href="#/business" data-page="business">Our Business</a></li>
+      <li><a href="#/how-it-works" data-page="how-it-works">How It Works</a></li>
+      <li><a href="#/stories" data-page="stories">Stories</a></li>
+      <li><a href="#/support" data-page="support">Contact</a></li>
+      <li><a href="#/join" data-page="join"><i class="fa-solid fa-qrcode"></i>Join Team</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#/">Home</a>
+    <a href="#/about" class="pg">About Me</a>
+    <a href="#/business" class="pg">Our Business</a>
+    <a href="#/how-it-works" class="pg">How It Works</a>
+    <a href="#/stories" class="pg">Success Stories</a>
+    <a href="#/support" class="pg">Contact &amp; Support</a>
+    <a href="#/join" class="pg">Join My Team</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================== HOME VIEW ============================== -->
+<div class="view active" id="view-home" data-view="home">
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-crest-bar reveal">
+          <img class="crest-ge" src="assets/images/global-empire-logo.png" alt="Global Empire Dream Team official logo" />
+          <div class="crest-meta">
+            <span class="crest-tag">OFFICIAL PARTNER PLATFORM</span>
+            <div class="crest-partners">
+              <span>Global Empire <em>Dream Team</em></span>
+              <span class="x">×</span>
+              <img class="crest-xab" src="assets/images/xab-logo.png" alt="XAB Club original logo" />
+            </div>
+          </div>
+        </div>
+        <h1>
+          <span class="row grad chars">BRIAN</span>
+          <span class="row script reveal" data-d="1">Cromley</span>
+        </h1>
+        <div class="hero-rockstar reveal" data-d="1">The Golden Rockstar</div>
+        <p class="sub reveal" data-d="2">Founder of <b>The Global Empire Dream Team</b>. U.S. Marine, speaker, trainer and mentor — uniting <b>20+ years in financial services</b> and <b>27 years in networking</b> to build leaders worldwide.</p>
+        <div class="pills reveal" data-d="2">
+          <span class="pill gold"><i class="fa-solid fa-crown"></i>10X Crown Ambassador</span>
+          <span class="pill"><i class="fa-solid fa-gem"></i>10X Diamond Executive</span>
+          <span class="pill"><i class="fa-solid fa-diamond"></i>2X Blue Diamond · Worldwide First</span>
+        </div>
+        <div class="ctas reveal" data-d="3">
+          <a href="#journey" class="btn btn-gold magnetic">Explore Leadership Journey <span class="arr"><i class="fa-solid fa-arrow-down"></i></span></a>
+          <a href="#register-qr" class="btn btn-dark magnetic">Scan Official QR <span class="arr"><i class="fa-solid fa-qrcode"></i></span></a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-badge"><span class="ic"><i class="fa-solid fa-star"></i></span>Worldwide First · 2X Blue Diamond</div>
+        <div class="hero-portrait-stage reveal" data-d="1">
+          <div class="portrait-aura" aria-hidden="true"></div>
+          <div class="portrait-ring" aria-hidden="true"></div>
+          <img class="hero-portrait-img" src="assets/images/brian-portrait-cutout.png" alt="Brian Cromley wearing black suit, AMG cap and sunglasses" />
+        </div>
+        <div class="pass reveal tilt" data-d="2" aria-label="Executive credential pass">
+          <div class="main">
+            <div class="top"><span>EXECUTIVE CREDENTIAL</span><img src="assets/images/xab-logo.png" alt="XAB Club" /></div>
+            <div class="route">
+              <div><b>OHIO</b><small>Mogadore Roots</small></div>
+              <div class="line"><i class="fa-solid fa-crown"></i></div>
+              <div><b>GLOBAL</b><small>Florida · Worldwide</small></div>
+            </div>
+            <div class="grid">
+              <div><small>XAB RANK</small><b>10X Diamond</b></div>
+              <div><small>WORLDWIDE</small><b>2X Blue Diamond</b></div>
+              <div><small>LEGACY</small><b>10X Crown</b></div>
+            </div>
+            <div class="cd">
+              <div><b>27+</b><span>Yrs Network</span></div>
+              <div><b>20+</b><span>Yrs Finance</span></div>
+              <div><b>8</b><span>Yrs USMC</span></div>
+              <div><b>$158M</b><span>2023 Vol</span></div>
+            </div>
+          </div>
+          <div class="stub">
+            <small>ID · ROCKSTAR</small>
+            <div class="bar"></div>
+            <small>XAB CLUB</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scrollcue" aria-hidden="true"><span></span>SCROLL TO EXPLORE</div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span><i class="fa-solid fa-crown"></i>10X Crown Ambassador</span><span>The Golden Rockstar</span>
+      <span><i class="fa-solid fa-gem"></i>2X Blue Diamond Executive</span><span>Worldwide First</span>
+      <span><i class="fa-solid fa-diamond"></i>10X Diamond Executive</span><span>Global Empire Dream Team</span>
+      <span><i class="fa-solid fa-chart-line"></i>$158M Team Volume 2023</span><span>Lead With Purpose</span>
+      <span><i class="fa-solid fa-crown"></i>10X Crown Ambassador</span><span>The Golden Rockstar</span>
+      <span><i class="fa-solid fa-gem"></i>2X Blue Diamond Executive</span><span>Worldwide First</span>
+      <span><i class="fa-solid fa-diamond"></i>10X Diamond Executive</span><span>Global Empire Dream Team</span>
+      <span><i class="fa-solid fa-chart-line"></i>$158M Team Volume 2023</span><span>Lead With Purpose</span>
+    </div>
+  </div>
+
+  <section id="empire">
+    <div class="container">
+      <div class="head-row">
+        <div>
+          <span class="kicker reveal"><span class="dot"></span>Executive Record</span>
+          <h2 class="h2 reveal" data-d="1">Built on discipline.<br><em>Proven worldwide.</em></h2>
+        </div>
+        <p class="lead reveal" data-d="2" style="max-width:460px">Every milestone reflects decades of service, financial mentorship, and unwavering commitment to empowering global teams.</p>
+      </div>
+      <div class="bento">
+        <div class="card tile photo tilt reveal">
+          <img src="assets/images/achievement-reference.webp" alt="Brian Cromley XAB Club 10X Diamond and 2X Blue Diamond Worldwide First achievement artwork" loading="lazy" />
+          <div class="star"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <h3>Worldwide First<br>2X Blue Diamond &amp; 10X Diamond</h3>
+          <p>First 2X Blue Diamond Executive recognized across the XAB Club global community.</p>
+        </div>
+        <div class="card tile gold-accent tilt reveal" data-d="1">
+          <div class="ico"><i class="fa-solid fa-crown"></i></div>
+          <h3>10X Crown Ambassador</h3>
+          <p>Highest industry leadership recognition backed by verified global team development.</p>
+        </div>
+        <div class="card tile stat tilt reveal" data-d="2">
+          <b data-count="158" data-prefix="$" data-suffix="M">0</b>
+          <span>Team volume sales in 2023</span>
+        </div>
+        <div class="card tile stat blue-accent tilt reveal" data-d="1">
+          <b data-count="27" data-suffix="+">0</b>
+          <span>Years in global networking</span>
+        </div>
+        <div class="card tile tilt reveal" data-d="2">
+          <div class="ico"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>8 Years U.S. Marine Corps</h3>
+          <p>Discipline, integrity, and mission-first leadership forged in service.</p>
+        </div>
+        <div class="card tile wide tilt reveal">
+          <div class="ico"><i class="fa-solid fa-award"></i></div>
+          <h3>Landmark Lifestyle &amp; Industry Rewards</h3>
+          <p>Million Dollar Dream Villa Earner (9 bedroom, 6.5 bath residence), Mercedes-Benz AMG Earner, Rolex Earner, and Seven-Figure Earner.</p>
+        </div>
+        <div class="card tile stat tilt reveal" data-d="1">
+          <b data-count="20" data-suffix="+">0</b>
+          <span>Years in financial services</span>
+        </div>
+        <div class="card tile blue-accent tilt reveal" data-d="2">
+          <div class="ico"><i class="fa-solid fa-microchip"></i></div>
+          <h3>XAB Club &amp; Vortex AI</h3>
+          <p>Exploring XRP digital-asset education &amp; global community collaboration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="journey">
+    <div class="container">
+      <div class="head">
+        <span class="kicker reveal"><span class="dot"></span>Global Leadership Trajectory</span>
+        <h2 class="h2 reveal" data-d="1">The journey,<br><em>chapter by chapter.</em></h2>
+        <p class="lead reveal" data-d="2">Scroll through Brian's evolution across the Global Empire Constellation — from Mogadore, Ohio and U.S. Marine Corps service to Florida, the $158M Global Empire summit, XAB Club, and the Worldwide First Diamond Citadel.</p>
+      </div>
+      <div class="layout">
+        <div class="sticky">
+          <div class="card daypanel">
+            <div>
+              <div class="lbl" id="dpWd">NOW TRACKING · ROOTS &amp; SERVICE</div>
+              <div class="big" id="dpBig">01<small>ERA</small></div>
+              <div class="name" id="dpName">Foundation</div>
+            </div>
+            <div class="daydots" id="dayDots"></div>
+            <div class="hint"><i class="fa-solid fa-compass"></i>Scroll smoothly or select an era to orbit the constellation.</div>
+          </div>
+        </div>
+        <div class="stops" id="stops"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="legacy" class="circle-reveal">
+    <div class="cr-sticky">
+      <div class="cr-pre">
+        <span class="kicker blue"><span class="dot"></span>Philosophy &amp; Purpose</span>
+        <h2 class="h2">Lead with <em>Vision</em></h2>
+      </div>
+      <div class="cr-stage" id="crStage">
+        <img class="cr-bg" src="assets/images/world-grid.svg" alt="" />
+        <div class="cr-copy" id="crCopy">
+          <img class="cr-crest" src="assets/images/global-empire-logo.png" alt="Global Empire Dream Team Crest" />
+          <span class="kicker blue"><span class="dot"></span>The Golden Rockstar Philosophy</span>
+          <h2 class="h2">“Lead with purpose. Share knowledge.<br><em>Build trust. Grow together.”</em></h2>
+          <p>Driven by faith, family, and an unstoppable mindset — empowering people around the globe to learn clearly, collaborate responsibly, and build lasting legacies.</p>
+          <a href="#/about" class="btn btn-gold magnetic">Read Full Biography <span class="arr"><i class="fa-solid fa-arrow-right"></i></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:40px">
+    <div class="container">
+      <div class="exp-grid">
+        <article class="card exp reveal">
+          <div class="art"><div class="orb-glyph">♛</div></div>
+          <div class="body">
+            <span class="when">Pillar 01 · Executive Culture</span>
+            <h3>Global Empire Dream Team</h3>
+            <p>A worldwide community rooted in respect, transparent communication, continuous education, and recognition of genuine effort.</p>
+          </div>
+        </article>
+        <article class="card exp reveal" data-d="1">
+          <div class="art"><img src="assets/images/xab-logo.png" alt="XAB Club logo" /></div>
+          <div class="body">
+            <span class="when">Pillar 02 · Digital Innovation</span>
+            <h3>XAB Club Ecosystem</h3>
+            <p>An XRP-focused technology and community platform introducing automated exchange-price comparison and global membership tools.</p>
+          </div>
+        </article>
+        <article class="card exp reveal" data-d="2">
+          <div class="art"><div class="orb-glyph" style="color:var(--blue-2);text-shadow:0 0 28px rgba(126,203,255,.55)">◉</div></div>
+          <div class="body">
+            <span class="when">Pillar 03 · Expanding Vision</span>
+            <h3>Vortex Capital AI</h3>
+            <p>Dedicated overview area for Vortex Capital AI within the Global Empire business briefing, awaiting official verified links.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="head center">
+        <span class="kicker reveal"><span class="dot"></span>Knowledge &amp; Onboarding</span>
+        <h2 class="h2 reveal" data-d="1">Informed steps <em>before you start.</em></h2>
+      </div>
+      <div class="steps">
+        <div class="card step reveal"><span class="n">01</span><div class="ic"><i class="fa-solid fa-book-open"></i></div><h3>Learn the Platform</h3><p>Understand XAB Club's stated purpose, key concepts, and current official platform documentation.</p></div>
+        <div class="card step reveal" data-d="1"><span class="n">02</span><div class="ic"><i class="fa-solid fa-wallet"></i></div><h3>Digital Wallet Safety</h3><p>Learn wallet addresses, private-key protection, recovery phrases, and network checks before signing anything.</p></div>
+        <div class="card step reveal" data-d="2"><span class="n">03</span><div class="ic"><i class="fa-solid fa-user-check"></i></div><h3>Review Registration</h3><p>Verify eligibility, official signup destination, and current registration guidelines before proceeding.</p></div>
+        <div class="card step reveal"><span class="n">04</span><div class="ic"><i class="fa-solid fa-file-contract"></i></div><h3>Package Terms</h3><p>Carefully inspect official thresholds, costs, conditions, and affiliate plan rules on the live platform.</p></div>
+        <div class="card step reveal" data-d="1"><span class="n">05</span><div class="ic"><i class="fa-solid fa-sliders"></i></div><h3>Platform Controls</h3><p>Follow only documented procedures from official guides and never rely on unsolicited messages.</p></div>
+        <div class="card step reveal" data-d="2"><span class="n">06</span><div class="ic"><i class="fa-solid fa-shield-halved"></i></div><h3>Risk Awareness</h3><p>Digital assets including XRP carry volatility and capital risk. No returns or affiliate earnings are guaranteed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEDICATED CLEAN QR CODE REGISTRATION SECTION -->
+  <section id="register-qr" style="padding-top:30px">
+    <div class="container">
+      <div class="card qr-spotlight reveal">
+        <div>
+          <span class="kicker blue"><span class="dot"></span>Official XAB Club QR Registration</span>
+          <h2 class="h2">Scan to join<br><em>Brian's Global Team.</em></h2>
+          <p class="lead">Ready to explore XAB Club directly under Brian Cromley? Scan the official QR code with your phone camera or open the verified signup portal for User ID <b style="color:var(--gold-1)">Rockstar</b>.</p>
+          <div class="qr-checklist">
+            <div><i class="fa-solid fa-check-circle"></i><span>Confirm official destination: <b style="color:var(--gold-1)">xabclub.com/signup?referer_id=Rockstar</b></span></div>
+            <div><i class="fa-solid fa-check-circle"></i><span>Review current official platform terms, fees, and eligibility before registering</span></div>
+            <div><i class="fa-solid fa-check-circle"></i><span>Keep wallet recovery phrases and private keys confidential at all times</span></div>
+          </div>
+          <div class="ctas">
+            <a class="btn btn-gold magnetic" href="https://xabclub.com/signup?referer_id=Rockstar" target="_blank" rel="noopener noreferrer">Open Signup Link <span class="arr"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <button class="btn btn-dark magnetic" type="button" id="copyRefBtn" data-ref="https://xabclub.com/signup?referer_id=Rockstar">Copy Referral URL <span class="arr"><i class="fa-regular fa-copy"></i></span></button>
+          </div>
+        </div>
+        <div class="qr-frame">
+          <div class="qr-brand-head">
+            <img src="assets/images/xab-logo.png" alt="XAB Club Official Logo" />
+            <span>OFFICIAL SIGNUP</span>
+          </div>
+          <a class="qr-code-box" href="https://xabclub.com/signup?referer_id=Rockstar" target="_blank" rel="noopener noreferrer" aria-label="Scan Brian Cromley XAB Club Referral QR">
+            <img src="assets/images/brian-referral-qr.png" alt="Brian Cromley Official XAB Club QR Code" />
+          </a>
+          <div class="qr-id-tag">USER ID: ROCKSTAR</div>
+          <div class="qr-url-sub">xabclub.com/signup?referer_id=Rockstar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="latest" style="padding-top:30px">
+    <div class="container">
+      <div class="head-row">
+        <div><span class="kicker blue reveal"><span class="dot"></span>Video &amp; Media Showcase</span><h2 class="h2 reveal" data-d="1">Stories, learning &amp; <em>updates.</em></h2></div>
+        <a href="#/stories" class="btn btn-dark reveal">View All Media <span class="arr"><i class="fa-solid fa-arrow-right"></i></span></a>
+      </div>
+      <div class="feed" id="videoFeed"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="container">
+      <div class="card band reveal">
+        <div>
+          <span class="kicker"><span class="dot"></span>Direct Connection</span>
+          <h2 class="h2">Have a question? <em>Let's connect.</em></h2>
+          <p class="lead">Reach out about Brian Cromley's leadership journey, official XAB Club materials, or explore Brian's lifestyle &amp; villa photography.</p>
+          <div class="socials" style="margin-top:20px">
+            <a class="social" href="https://www.facebook.com/brian.cromley" target="_blank" rel="noopener noreferrer" aria-label="Brian Cromley Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social" href="https://www.facebook.com/share/p/1G3hWqosQt/" target="_blank" rel="noopener noreferrer" aria-label="Dream Villa Photos"><i class="fa-solid fa-house-chimney"></i></a>
+            <a class="social" href="https://www.xabclub.com" target="_blank" rel="noopener noreferrer" aria-label="XAB Club Official"><i class="fa-solid fa-globe"></i></a>
+          </div>
+        </div>
+        <div style="display:grid;gap:12px">
+          <a href="#/support" class="btn btn-gold magnetic" style="justify-content:center">Contact &amp; Support <span class="arr"><i class="fa-solid fa-arrow-right"></i></span></a>
+          <button type="button" class="btn btn-dark magnetic open-chat" style="justify-content:center"><i class="fa-solid fa-comments" style="color:var(--blue-2)"></i> Ask Website Assistant</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============================== ABOUT VIEW ============================== -->
+<div class="view" id="view-about" data-view="about">
+  <section class="page-hero">
+    <div class="container page-hero-grid">
+      <div>
+        <div class="crumbs"><a href="#/">Home</a><span>/</span><span>About Me</span></div>
+        <span class="kicker"><span class="dot"></span>Biography &amp; Heritage</span>
+        <h1>Mr. Brian Cromley,<br><em>The Golden Rockstar.</em></h1>
+        <p class="lead">Originally from Mogadore, Ohio, Brian has called Florida home for 15 years between Sarasota, Bradenton, and the Florida Keys — uniting military discipline, financial mastery, and 27 years of global network leadership.</p>
+        <div class="ctas" style="margin-top:24px"><a href="#/business" class="btn btn-gold magnetic">Explore Our Business <span class="arr"><i class="fa-solid fa-arrow-right"></i></span></a></div>
+      </div>
+      <div class="page-hero-portrait">
+        <div class="portrait-aura"></div>
+        <img src="assets/images/brian-portrait-cutout.png" alt="Brian Cromley portrait" />
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="container split-2">
+      <article class="card panel-pad reveal">
+        <span class="kicker"><span class="dot"></span>My Story</span>
+        <h2 class="h2" style="font-size:2.1rem">Faith, Family &amp; <em>Discipline.</em></h2>
+        <p style="color:var(--ink2);margin-bottom:14px">With over 20 years of experience in Financial Services, 27 years in the Networking Industry, and 8 years of honorable service in the United States Marine Corps, Brian brings rare rigor, energy, and heart to every organization he builds.</p>
+        <p style="color:var(--ink2);margin-bottom:14px">A proud man of God, devoted father, and grandfather, Brian is blessed with six children — four daughters, Kaila, Lauren, Kyanna, and Kaila Jade, and two sons, Taylor and Shane — along with three grandchildren: Jaxon, Jameson, and Juniper.</p>
+        <p style="color:var(--ink2)">Internationally recognized as a Speaker, Leader, Trainer, Coach, Mentor, and Entrepreneur, Brian founded <b style="color:var(--gold-1)">The Global Empire Dream Team</b> to help people turn bold goals into disciplined daily execution.</p>
+        <div class="signature" style="font-size:2.6rem;margin-top:16px">Brian Cromley</div>
+      </article>
+      <article class="card panel-pad reveal" data-d="1">
+        <span class="kicker blue"><span class="dot"></span>Verified Highlights</span>
+        <h2 class="h2" style="font-size:2.1rem">Career <em>Milestones.</em></h2>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-crown"></i><span>10X Crown Ambassador in the industry</span></li>
+          <li><i class="fa-solid fa-diamond"></i><span>2X Blue Diamond Executive with XAB Club (Worldwide First)</span></li>
+          <li><i class="fa-solid fa-gem"></i><span>10X Diamond Executive with XAB Club</span></li>
+          <li><i class="fa-solid fa-house"></i><span>Million Dollar Dream Villa Earner — 9 bedroom, 6.5 bath villa</span></li>
+          <li><i class="fa-solid fa-car-side"></i><span>Mercedes-Benz AMG Earner &amp; Rolex Earner</span></li>
+          <li><i class="fa-solid fa-chart-line"></i><span>Seven-Figure Earner · $158 Million in Team Volume Sales (2023)</span></li>
+        </ul>
+        <div class="ctas" style="margin-top:22px">
+          <a class="btn btn-dark" href="https://www.facebook.com/brian.cromley" target="_blank" rel="noopener noreferrer">Facebook Profile <span class="arr"><i class="fa-brands fa-facebook-f"></i></span></a>
+          <a class="btn btn-light" href="https://www.facebook.com/share/p/1G3hWqosQt/" target="_blank" rel="noopener noreferrer">9-Bed Villa Photos</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="head"><span class="kicker"><span class="dot"></span>Achievements &amp; Recognition</span><h2 class="h2">The record of <em>work.</em></h2></div>
+      <div class="trophy-grid">
+        <article class="card trophy-card reveal"><b>10X</b><span>Crown Ambassador</span></article>
+        <article class="card trophy-card reveal" data-d="1"><b>10X</b><span>Diamond Executive · XAB Club</span></article>
+        <article class="card trophy-card reveal" data-d="2"><b>2X</b><span>Blue Diamond Executive · XAB Club</span></article>
+        <article class="card trophy-card reveal" data-d="3"><b>First</b><span>Worldwide First · 2X Blue Diamond</span></article>
+        <article class="card trophy-card reveal"><b>Villa</b><span>9 bedroom, 6.5 bath dream villa</span></article>
+        <article class="card trophy-card reveal" data-d="1"><b>AMG</b><span>Mercedes-Benz AMG Earner</span></article>
+        <article class="card trophy-card reveal" data-d="2"><b>Rolex</b><span>Rolex Earner</span></article>
+        <article class="card trophy-card reveal" data-d="3"><b>7-Figure</b><span>Seven-figure earner</span></article>
+        <article class="card trophy-card wide reveal"><b>$158M</b><span>Team volume sales in 2023</span></article>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== BUSINESS VIEW ============================== -->
+<div class="view" id="view-business" data-view="business">
+  <section class="page-hero">
+    <div class="container page-hero-grid">
+      <div>
+        <div class="crumbs"><a href="#/">Home</a><span>/</span><span>Our Business</span></div>
+        <span class="kicker"><span class="dot"></span>Platform Overview</span>
+        <h1>Explore XAB Club &amp; <em>Business Vision.</em></h1>
+        <p class="lead">A clear, neutral overview of the digital-asset concepts and platforms Brian Cromley is associated with. Always confirm live terms, fees, and eligibility directly through official documentation.</p>
+        <div class="ctas" style="margin-top:24px"><a href="#/how-it-works" class="btn btn-gold magnetic">View How It Works <span class="arr"><i class="fa-solid fa-arrow-right"></i></span></a></div>
+      </div>
+      <div class="page-hero-portrait">
+        <img src="assets/images/xab-logo.png" alt="XAB Club Official Logo" style="max-height:240px;margin:auto" />
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="container split-2">
+      <article class="card panel-pad reveal">
+        <img src="assets/images/xab-logo.png" alt="XAB Club" style="height:64px;width:auto;margin-bottom:16px" />
+        <span class="badge">Primary Platform Overview</span>
+        <h2 class="h2" style="font-size:2rem">XAB Club</h2>
+        <p style="color:var(--ink2)">XAB Club presents itself as an XRP-focused technology and affiliate platform. Published materials describe automated exchange-price comparison, XRP-related trading concepts, and a global community structure.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-check"></i><span>Introductory education on XRP and digital networks</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Platform tools documented by official user materials</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Membership &amp; affiliate rules subject to current live terms</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Global leadership events, training &amp; community mentorship</span></li>
+        </ul>
+      </article>
+      <article class="card panel-pad reveal" data-d="1">
+        <div style="font-size:2.6rem;color:var(--blue-2);margin-bottom:14px"><i class="fa-solid fa-atom"></i></div>
+        <span class="badge blue">Dedicated Partner Section</span>
+        <h2 class="h2" style="font-size:2rem">Vortex <em>Capital AI</em></h2>
+        <p style="color:var(--ink2)">Dedicated overview space included within the Global Empire business briefing. Final verified company descriptions, official portals, and current service terms should always be reviewed directly with official sources.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-circle-info"></i><span>Approved platform overview &amp; official documentation link</span></li>
+          <li><i class="fa-solid fa-circle-info"></i><span>Current eligibility, terms &amp; risk disclosures</span></li>
+          <li><i class="fa-solid fa-circle-info"></i><span>No performance guarantees or unverified claims made</span></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="head"><span class="kicker"><span class="dot"></span>Membership &amp; Transparency</span><h2 class="h2">Clear terms <em>matter.</em></h2></div>
+      <div class="table-wrap reveal">
+        <table class="details-table">
+          <thead><tr><th>Information</th><th>Status</th><th>Verification Source</th></tr></thead>
+          <tbody>
+            <tr><td>Package names and thresholds</td><td><span class="badge">Verify Live</span></td><td>Current official XAB Club plan</td></tr>
+            <tr><td>Fees, renewals, and conditions</td><td><span class="badge">Verify Live</span></td><td>Current official platform terms</td></tr>
+            <tr><td>Eligibility and qualification rules</td><td><span class="badge">Verify Live</span></td><td>Official documentation</td></tr>
+            <tr><td>Referral and payout conditions</td><td><span class="badge">Verify Live</span></td><td>Latest official affiliate terms</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== HOW IT WORKS VIEW ============================== -->
+<div class="view" id="view-how-it-works" data-view="how-it-works">
+  <section class="page-hero">
+    <div class="container page-hero-grid">
+      <div>
+        <div class="crumbs"><a href="#/">Home</a><span>/</span><span>How It Works</span></div>
+        <span class="kicker"><span class="dot"></span>Educational Framework</span>
+        <h1>Learn. Verify.<br><em>Make Informed Choices.</em></h1>
+        <p class="lead">A structured educational guide to XRP basics, digital wallet protection, registration steps, and responsible participation.</p>
+      </div>
+      <div class="page-hero-portrait">
+        <div class="card panel-pad" style="text-align:center;max-width:340px">
+          <i class="fa-solid fa-shield-halved" style="font-size:3rem;color:var(--gold-2);margin-bottom:12px"></i>
+          <h3 style="color:var(--gold-1);margin-bottom:6px">WALLET SECURITY FIRST</h3>
+          <p style="color:var(--ink2);font-size:0.9rem">Never share private keys or recovery phrases. Verify every address and supported network before signing any transfer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:10px">
+    <div class="container">
+      <div class="head"><span class="kicker blue"><span class="dot"></span>Educational Roadmap</span><h2 class="h2">Start with the <em>basics.</em></h2></div>
+      <div class="steps">
+        <div class="card step reveal"><span class="n">01</span><div class="ic"><i class="fa-solid fa-book"></i></div><h3>Learn the Platform</h3><p>Review XAB Club's purpose, architecture, and official documentation.</p></div>
+        <div class="card step reveal" data-d="1"><span class="n">02</span><div class="ic"><i class="fa-solid fa-wallet"></i></div><h3>Understand Wallets</h3><p>Master public addresses, private keys, seed phrases, and network checks.</p></div>
+        <div class="card step reveal" data-d="2"><span class="n">03</span><div class="ic"><i class="fa-solid fa-user-plus"></i></div><h3>Official Registration</h3><p>Verify the exact referral URL (<b style="color:var(--gold-1)">Rockstar</b>) and check eligibility requirements.</p></div>
+        <div class="card step reveal"><span class="n">04</span><div class="ic"><i class="fa-solid fa-layer-group"></i></div><h3>Package Conditions</h3><p>Inspect current thresholds, limitations, and fees before any selection.</p></div>
+        <div class="card step reveal" data-d="1"><span class="n">05</span><div class="ic"><i class="fa-solid fa-gauge-high"></i></div><h3>Dashboard Tools</h3><p>Use only documented controls in the official user guide.</p></div>
+        <div class="card step reveal" data-d="2"><span class="n">06</span><div class="ic"><i class="fa-solid fa-network-wired"></i></div><h3>Affiliate Terms</h3><p>Review qualification criteria and conditional reward payouts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="container">
+      <div class="head center"><span class="kicker"><span class="dot"></span>FAQ</span><h2 class="h2">Frequently asked <em>questions.</em></h2></div>
+      <div class="faq">
+        <details class="card"><summary>Where can I find official XAB Club details?<i class="fa-solid fa-plus"></i></summary><p>Visit <a href="https://www.xabclub.com" target="_blank" rel="noopener noreferrer" style="color:var(--gold-1);text-decoration:underline">www.xabclub.com</a> and review current platform terms, policies, and documentation.</p></details>
+        <details class="card"><summary>How do I protect my digital wallet?<i class="fa-solid fa-plus"></i></summary><p>Never disclose recovery phrases or private keys to anyone, double-check destination addresses and networks, and ignore unsolicited support requests.</p></details>
+        <details class="card"><summary>Can trading profits or affiliate income be guaranteed?<i class="fa-solid fa-plus"></i></summary><p>No. Digital assets, trading, and affiliate commissions carry risk and are never guaranteed. Review official terms and make independent decisions.</p></details>
+        <details class="card"><summary>How do I register under Brian Cromley?<i class="fa-solid fa-plus"></i></summary><p>Use Brian's official referral link (<b style="color:var(--gold-1)">https://xabclub.com/signup?referer_id=Rockstar</b>) or scan the QR code on the Join Team page.</p></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== STORIES VIEW ============================== -->
+<div class="view" id="view-stories" data-view="stories">
+  <section class="page-hero">
+    <div class="container">
+      <div class="crumbs"><a href="#/">Home</a><span>/</span><span>Success Stories</span></div>
+      <span class="kicker"><span class="dot"></span>Global Community &amp; Media</span>
+      <h1>Stories of Leadership,<br><em>Growth &amp; Milestones.</em></h1>
+      <p class="lead">Verified recognition moments, community highlights, and media slots designed for authentic experiences with transparent context.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px">
+    <div class="container">
+      <div class="feed" id="storiesVideoFeed"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="container">
+      <div class="head"><span class="kicker blue"><span class="dot"></span>Community Voices</span><h2 class="h2">Approved member <em>slots.</em></h2></div>
+      <div class="exp-grid">
+        <article class="card panel-pad reveal"><span class="badge">Testimonial Slot 01</span><h3 style="color:var(--gold-1);margin:14px 0 8px">Leadership Experience</h3><p style="color:var(--ink2)">Reserved for authentic member feedback shared with explicit speaker permission and accurate context.</p></article>
+        <article class="card panel-pad reveal" data-d="1"><span class="badge blue">Testimonial Slot 02</span><h3 style="color:var(--gold-1);margin:14px 0 8px">Community Collaboration</h3><p style="color:var(--ink2)">Reserved for genuine community stories and training reflections — never presented as guaranteed financial outcomes.</p></article>
+        <article class="card panel-pad reveal" data-d="2"><span class="badge">Testimonial Slot 03</span><h3 style="color:var(--gold-1);margin:14px 0 8px">Learning Journey</h3><p style="color:var(--ink2)">Reserved for verified educational experiences across the Global Empire Dream Team worldwide network.</p></article>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== JOIN TEAM VIEW ============================== -->
+<div class="view" id="view-join" data-view="join">
+  <section class="page-hero">
+    <div class="container page-hero-grid">
+      <div>
+        <div class="crumbs"><a href="#/">Home</a><span>/</span><span>Join My Team</span></div>
+        <span class="kicker"><span class="dot"></span>Official Registration · User ID: Rockstar</span>
+        <h1>Connect. Learn.<br><em>Grow Together.</em></h1>
+        <p class="lead">Use Brian Cromley's official XAB Club referral link or scan his verified QR code below to get started after reviewing current official terms and risk disclosures.</p>
+        <div class="ctas" style="margin-top:24px">
+          <a href="https://xabclub.com/signup?referer_id=Rockstar" target="_blank" rel="noopener noreferrer" class="btn btn-gold magnetic">Open Official Signup <span class="arr"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+          <button type="button" class="btn btn-dark magnetic" id="copyRefBtnJoin" data-ref="https://xabclub.com/signup?referer_id=Rockstar">Copy Referral URL</button>
+        </div>
+      </div>
+      <div class="qr-frame" style="max-width:340px">
+        <a class="qr-code-box" href="https://xabclub.com/signup?referer_id=Rockstar" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/brian-referral-qr.png" alt="Brian Cromley XAB Club QR Code" />
+        </a>
+        <div class="qr-id-tag">USER ID: ROCKSTAR</div>
+        <div class="qr-url-sub">https://xabclub.com/signup?referer_id=Rockstar</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:10px">
+    <div class="container">
+      <div class="steps">
+        <div class="card step reveal"><span class="n">01</span><div class="ic"><i class="fa-solid fa-file-lines"></i></div><h3>Read Official Terms</h3><p>Confirm current platform rules, fees, and eligibility before creating an account.</p></div>
+        <div class="card step reveal" data-d="1"><span class="n">02</span><div class="ic"><i class="fa-solid fa-scale-balanced"></i></div><h3>Understand Risks</h3><p>Digital assets are volatile and involve possible loss of capital.</p></div>
+        <div class="card step reveal" data-d="2"><span class="n">03</span><div class="ic"><i class="fa-solid fa-link"></i></div><h3>Verify URL &amp; ID</h3><p>Confirm destination shows <b>referer_id=Rockstar</b> on official <b>xabclub.com</b>.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== SUPPORT VIEW ============================== -->
+<div class="view" id="view-support" data-view="support">
+  <section class="page-hero">
+    <div class="container">
+      <div class="crumbs"><a href="#/">Home</a><span>/</span><span>Contact &amp; Support</span></div>
+      <span class="kicker"><span class="dot"></span>Get In Touch</span>
+      <h1>How can we <em>help?</em></h1>
+      <p class="lead">Send a general inquiry about Brian Cromley's Global Empire Dream Team, leadership events, or where to verify official XAB Club materials.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px">
+    <div class="container split-2">
+      <div class="card panel-pad reveal">
+        <span class="kicker blue"><span class="dot"></span>Official Channels</span>
+        <h2 class="h2" style="font-size:2rem">Connect with <em>Brian.</em></h2>
+        <ul class="check-list">
+          <li><i class="fa-brands fa-facebook-f"></i><span>Facebook: <a href="https://www.facebook.com/brian.cromley" target="_blank" rel="noopener noreferrer" style="color:var(--gold-1);text-decoration:underline">facebook.com/brian.cromley</a></span></li>
+          <li><i class="fa-solid fa-house"></i><span>Dream Villa Photos: <a href="https://www.facebook.com/share/p/1G3hWqosQt/" target="_blank" rel="noopener noreferrer" style="color:var(--gold-1);text-decoration:underline">View Album</a></span></li>
+          <li><i class="fa-solid fa-qrcode"></i><span>Official Signup: <a href="https://xabclub.com/signup?referer_id=Rockstar" target="_blank" rel="noopener noreferrer" style="color:var(--gold-1);text-decoration:underline">User ID Rockstar</a></span></li>
+          <li><i class="fa-solid fa-shield"></i><span>Safety Reminder: Never send passwords, private keys, or wallet seed phrases via any message or form.</span></li>
+        </ul>
+      </div>
+      <form class="card form-card reveal" id="contactForm" data-d="1">
+        <span class="kicker"><span class="dot"></span>Direct Inquiry Preview</span>
+        <h2 class="h2" style="font-size:2rem;margin-bottom:18px">Send a <em>message.</em></h2>
+        <div class="form-grid">
+          <label>Full Name *<input name="name" type="text" required placeholder="Your full name" /></label>
+          <label>Email Address *<input name="email" type="email" required placeholder="you@example.com" /></label>
+          <label>Country<input name="country" type="text" placeholder="Your country" /></label>
+          <label>Topic<select name="subject"><option>General Inquiry</option><option>Global Empire Dream Team</option><option>XAB Club Official Links</option><option>Website Support</option></select></label>
+          <label class="full">Message *<textarea name="message" required placeholder="How can we assist you?"></textarea></label>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px">
+          <p id="formStatus" style="color:var(--blue-2);font-size:0.86rem">Design preview form — ready to wire to backend endpoint.</p>
+          <button type="submit" class="btn btn-gold magnetic">Send Inquiry <span class="arr"><i class="fa-solid fa-arrow-right"></i></span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== LEGAL VIEW ============================== -->
+<div class="view" id="view-legal" data-view="legal">
+  <section class="page-hero">
+    <div class="container">
+      <div class="crumbs"><a href="#/">Home</a><span>/</span><span>Legal &amp; Disclosures</span></div>
+      <span class="kicker"><span class="dot"></span>Transparency &amp; Risk Awareness</span>
+      <h1>Risk Disclosure &amp; <em>Legal Drafts</em></h1>
+      <p class="lead">Important notice regarding digital assets, educational content, and independent participation.</p>
+    </div>
+  </section>
+  <section style="padding-top:10px">
+    <div class="container split-2">
+      <article class="card panel-pad reveal">
+        <span class="badge">Risk Disclosure</span>
+        <h3 style="color:var(--gold-1);margin:14px 0 10px">No Guaranteed Returns</h3>
+        <p style="color:var(--ink2)">Digital assets, including XRP, can be volatile and involve risk, including possible loss of capital. No trading return, bonus, or affiliate commission is guaranteed. This website provides general personal and educational information only and is not financial, investment, tax, or legal advice.</p>
+      </article>
+      <article class="card panel-pad reveal" data-d="1">
+        <span class="badge blue">Draft Policies</span>
+        <h3 style="color:var(--gold-1);margin:14px 0 10px">Privacy &amp; Terms Notice</h3>
+        <p style="color:var(--ink2)">Draft privacy and terms notices cover form inquiries and third-party platform links. Visitors should review official XAB Club terms, policies, and disclosures independently before participating.</p>
+      </article>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logos">
+          <img class="ge" src="assets/images/global-empire-logo.png" alt="Global Empire Dream Team" />
+          <img class="xb" src="assets/images/xab-logo.png" alt="XAB Club" />
+        </div>
+        <p>Leadership. Vision. Global Success. Official executive website of Brian Cromley — The Golden Rockstar &amp; Founder of The Global Empire Dream Team.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#/">Home</a></li>
+          <li><a href="#/about">About Brian Cromley</a></li>
+          <li><a href="#/business">Our Business</a></li>
+          <li><a href="#/how-it-works">How It Works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="#/stories">Success Stories</a></li>
+          <li><a href="#/join">Join Team (Rockstar)</a></li>
+          <li><a href="#/support">Contact &amp; Support</a></li>
+          <li><a href="https://www.facebook.com/brian.cromley" target="_blank" rel="noopener noreferrer">Facebook Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal &amp; Links</h4>
+        <ul>
+          <li><a href="#/legal">Risk Disclosure</a></li>
+          <li><a href="#/legal">Privacy Policy · Draft</a></li>
+          <li><a href="#/legal">Terms &amp; Conditions · Draft</a></li>
+          <li><a href="https://www.xabclub.com" target="_blank" rel="noopener noreferrer">www.xabclub.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="risk-box">
+      <i class="fa-solid fa-circle-info"></i>
+      <p><b>Risk Disclosure:</b> Digital assets, including XRP, can be volatile and involve risk, including possible loss of capital. Trading and affiliate rewards are not guaranteed. This website is for general information only and is not financial, investment, tax or legal advice. Review current official terms and make independent decisions.</p>
+    </div>
+
+    <div class="big-word">Global <em>Empire</em></div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Global Empire Dream Team · Brian Cromley. All rights reserved.</span>
+      <span>Black-Label Executive Edition</span>
+    </div>
+  </div>
+</footer>
+
+<button class="chat-toggle" type="button" id="chatToggle" aria-label="Open website assistant">
+  <i class="fa-solid fa-sparkles"></i> Ask a Question
+</button>
+<aside class="chat-panel" id="chatPanel" aria-hidden="true" aria-label="Website information assistant">
+  <div class="chat-head">
+    <span class="chat-avatar">BC</span>
+    <div>
+      <strong>Global Empire Assistant</strong>
+      <small>General Information Guide</small>
+    </div>
+    <button class="chat-close" id="chatClose" type="button" aria-label="Close assistant">×</button>
+  </div>
+  <div class="chat-body">
+    <div class="chat-answer" id="chatAnswer" aria-live="polite">Choose a topic below to explore Brian Cromley's Global Empire Dream Team and official registration info.</div>
+    <button type="button" data-ans="Brian Cromley — The Golden Rockstar — brings 8 years of U.S. Marine Corps discipline, 20+ years in financial services, and 27 years in global networking as Founder of The Global Empire Dream Team.">About Brian Cromley</button>
+    <button type="button" data-ans="Brian is a 10X Crown Ambassador, 10X Diamond Executive, and Worldwide First 2X Blue Diamond Executive with XAB Club, achieving $158M in team volume sales in 2023.">Ranks &amp; Recognition</button>
+    <button type="button" data-ans="Register via Brian's official XAB Club referral link (https://xabclub.com/signup?referer_id=Rockstar) — User ID: Rockstar.">How to Join (Rockstar)</button>
+    <button type="button" data-ans="Digital assets including XRP involve volatility and capital risk. No earnings or trading profits are guaranteed; always review current official terms independently.">Risk &amp; Safety Notice</button>
+  </div>
+</aside>
+
+<div class="lb" id="vmodal" role="dialog" aria-modal="true" aria-label="Video showcase modal">
+  <div class="card vmodal-box">
+    <button class="lb-btn lb-close" id="vmodalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <span class="kicker blue" style="justify-content:center"><span class="dot"></span>Media Slot Ready</span>
+    <h2 class="h2" id="vmodalTitle" style="font-size:2rem;margin-top:14px">Video Showcase</h2>
+    <p id="vmodalDesc" style="color:var(--ink2);margin:10px auto 20px;max-width:520px"></p>
+    <div style="padding:28px;border-radius:18px;border:1px dashed var(--line2);background:rgba(232,198,116,.05);color:var(--gold-1)">
+      <i class="fa-solid fa-film" style="font-size:2rem;margin-bottom:10px;display:block;color:var(--blue-2)"></i>
+      <span style="font-size:0.9rem">Drop your final MP4 into <code style="color:var(--blue-1)">assets/videos/</code> to stream directly inside this modal.</span>
+    </div>
+  </div>
+</div>
+
+<script defer src="assets/js/app.js"></script>
+<script type="module" src="assets/js/scene3d.js"></script>
+</body>
+</html>
